@@ -64,14 +64,29 @@
     "stock": true,
     "title": "Bleach Remix Vol. 20"
   },
+  "https://panini.com.br/bleach-remix-vol-20-abler020r2": {
+    "status": "preorder",
+    "stock": false,
+    "title": "Bleach Remix Vol. 20"
+  },
   "https://panini.com.br/bleach-remix-vol-21": {
     "status": "in_stock",
     "stock": true,
     "title": "Bleach Remix Vol. 21"
   },
+  "https://panini.com.br/bleach-remix-vol-21-abler021r2": {
+    "status": "preorder",
+    "stock": false,
+    "title": "Bleach Remix Vol. 21"
+  },
   "https://panini.com.br/bleach-remix-vol-22": {
     "status": "in_stock",
     "stock": true,
+    "title": "Bleach Remix Vol. 22"
+  },
+  "https://panini.com.br/bleach-remix-vol-22-abler022r2": {
+    "status": "preorder",
+    "stock": false,
     "title": "Bleach Remix Vol. 22"
   },
   "https://panini.com.br/bleach-remix-vol-23": {
