@@ -30,28 +30,28 @@
     "title": "Bleach Remix Vol. 14"
   },
   "https://panini.com.br/bleach-remix-vol-15": {
-    "status": "preorder",
+    "status": "out_of_stock",
     "stock": false,
     "title": "Bleach Remix Vol. 15"
   },
   "https://panini.com.br/bleach-remix-vol-16": {
-    "status": "preorder",
+    "status": "out_of_stock",
     "stock": false,
     "title": "Bleach Remix Vol. 16"
   },
   "https://panini.com.br/bleach-remix-vol-17": {
-    "status": "preorder",
+    "status": "out_of_stock",
     "stock": false,
     "title": "Bleach Remix Vol. 17"
   },
   "https://panini.com.br/bleach-remix-vol-18": {
-    "status": "preorder",
-    "stock": false,
+    "status": "in_stock",
+    "stock": true,
     "title": "Bleach Remix Vol. 18"
   },
   "https://panini.com.br/bleach-remix-vol-19": {
-    "status": "preorder",
-    "stock": false,
+    "status": "in_stock",
+    "stock": true,
     "title": "Bleach Remix Vol. 19"
   },
   "https://panini.com.br/bleach-remix-vol-2": {

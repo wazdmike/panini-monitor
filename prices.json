@@ -50,7 +50,7 @@
   "https://panini.com.br/bleach-remix-vol-15": {
     "price": "69.90",
     "shop": "Panini",
-    "status": "preorder",
+    "status": "out_of_stock",
     "stock": false,
     "title": "Bleach Remix Vol. 15",
     "url": "https://panini.com.br/bleach-remix-vol-15"
@@ -58,7 +58,7 @@
   "https://panini.com.br/bleach-remix-vol-16": {
     "price": "69.90",
     "shop": "Panini",
-    "status": "preorder",
+    "status": "out_of_stock",
     "stock": false,
     "title": "Bleach Remix Vol. 16",
     "url": "https://panini.com.br/bleach-remix-vol-16"
@@ -66,7 +66,7 @@
   "https://panini.com.br/bleach-remix-vol-17": {
     "price": "69.90",
     "shop": "Panini",
-    "status": "preorder",
+    "status": "out_of_stock",
     "stock": false,
     "title": "Bleach Remix Vol. 17",
     "url": "https://panini.com.br/bleach-remix-vol-17"
@@ -74,16 +74,16 @@
   "https://panini.com.br/bleach-remix-vol-18": {
     "price": "69.90",
     "shop": "Panini",
-    "status": "preorder",
-    "stock": false,
+    "status": "in_stock",
+    "stock": true,
     "title": "Bleach Remix Vol. 18",
     "url": "https://panini.com.br/bleach-remix-vol-18"
   },
   "https://panini.com.br/bleach-remix-vol-19": {
     "price": "69.90",
     "shop": "Panini",
-    "status": "preorder",
-    "stock": false,
+    "status": "in_stock",
+    "stock": true,
     "title": "Bleach Remix Vol. 19",
     "url": "https://panini.com.br/bleach-remix-vol-19"
   },
